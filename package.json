@@ -1,0 +1,26 @@
+{
+  "name": "quarius",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+    "main": "index.js",
+  "scripts": {
+    "watch": "tsc --watch",
+    "dev": "nodemon dist/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "nodemon": "^3.1.14",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.31",
+    "@langchain/ollama": "^1.2.6",
+    "langchain": "^1.2.30",
+    "ollama": "^0.6.3",
+    "zod": "^4.3.6"
+  }
+}
